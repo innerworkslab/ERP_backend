@@ -223,6 +223,34 @@ class PermissionSeeder extends Seeder
                 ['name' => 'Approve Purchase Return', 'key' => 'approve_purchase_return'],
                 ['name' => 'Reject Purchase Return', 'key' => 'reject_purchase_return'],
             ],
+
+            //Delivery Provider
+            'delivery_provider_feature' => [
+                ['name' => 'View Delivery Provider', 'key' => 'view_delivery_provider'],
+                ['name' => 'Create Delivery Provider', 'key' => 'create_delivery_provider'],
+                ['name' => 'Update Delivery Provider', 'key' => 'update_delivery_provider'],
+            ],
+
+            'sale_invoice_feature' => [
+                ['name' => 'View Sale Invoice', 'key' => 'view_sale_invoice'],
+                ['name' => 'Create Sale Invoice', 'key' => 'create_sale_invoice'],
+                ['name' => 'Update Sale Invoice', 'key' => 'update_sale_invoice'],
+                ['name' => 'Delete Sale Invoice', 'key' => 'delete_sale_invoice'],
+                ['name' => 'Pending Sale Invoice', 'key' => 'pending_sale_invoice'],
+                ['name' => 'Ordered Sale Invoice', 'key' => 'ordered_sale_invoice'],
+                ['name' => 'Reserved Sale Invoice', 'key' => 'reserved_sale_invoice'],
+                ['name' => 'Delivered Sale Invoice', 'key' => 'delivered_sale_invoice']
+            ],
+
+            'deliver_note_feature' => [
+                ['name' => 'View Deliver Note', 'key' => 'view_deliver_note'],
+                ['name' => 'Create Deliver Note', 'key' => 'create_deliver_note'],
+                ['name' => 'Update Deliver Note', 'key' => 'update_deliver_note'],
+                ['name' => 'Pending Deliver Note', 'key' => 'pending_deliver_note'],
+                ['name' => 'Confirm Deliver Note', 'key' => 'confirm_deliver_note'],
+                ['name' => 'Reject Deliver Note', 'key' => 'reject_deliver_note'],
+                ['name' => 'Cancel Deliver Note', 'key' => 'cancel_deliver_note'],
+            ],
             
             // Location
             'location_feature' => [
@@ -266,6 +294,11 @@ class PermissionSeeder extends Seeder
                 ['name' => 'Update Cashbook Adjustment', 'key' => 'update_cashbook_adjustment'],
                 ['name' => 'Approve Cashbook Adjustment', 'key' => 'approve_cashbook_adjustment'],
                 ['name' => 'Delete Cashbook Adjustment', 'key' => 'delete_cashbook_adjustment'],
+            ],
+
+            // Cashbook Ledger
+            'cashbook_ledger_feature' => [
+                ['name' => 'View Cashbook Ledger', 'key' => 'view_cashbook_ledger'],
             ],
         ];
 
